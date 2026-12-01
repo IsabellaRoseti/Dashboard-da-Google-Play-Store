@@ -1,0 +1,4 @@
+dash
+pandas
+# gunicorn so e necessario se for fazer o deploy (Render)
+gunicorn
